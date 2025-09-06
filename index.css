@@ -1,0 +1,218 @@
+body{
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    padding-top: 0%;
+    scroll-behavior: auto;
+}
+
+#mothercontainer{
+    background-color: rgb(0, 33, 52);
+    margin-bottom: 0%;
+}
+
+#header_div{
+    grid-column: 1rf 1rf;
+    display: flex;
+    background-color: rgb(14, 34, 134);
+    width: 100%;
+    position: fixed;
+}
+
+header {
+    grid-column: 1rf 1rf;
+    display: flex;
+    background-color: rgb(14, 34, 134);
+}
+
+
+#logo {
+    width: 20%;
+    margin-left: 7%;
+    
+}
+
+
+
+#a1{
+    margin-left: 57%;
+    text-decoration: none;
+    color: white;
+    padding-top: 4%;
+}
+
+#a2{
+    margin-left: 10%;
+    text-decoration: none;
+    color: white;
+    padding-top: 4%;
+}
+#a3{
+    margin-left: 10%;
+    text-decoration: none;
+    color: white;
+    padding-top: 4%;
+}
+
+#a_div{
+    font-size: x-large;
+    width: 70%;
+   padding-top: 1.2%;
+}
+
+#text_one{
+    font-family: algerian;
+    font-size: x-large;
+    color: rgb(223, 223, 223);   
+}
+
+#text_two{
+    font-family: algerian;
+    font-size: x-large;
+    color: rgb(223, 223, 223);
+}
+
+#button_paragraph{
+    font-family: algerian;
+    font-size: x-large;
+    color: rgb(223, 223, 223);
+}
+
+button{
+    height: 15%;
+    width: 55%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    overflow: hidden;   
+    background-color: rgba(255, 255, 255, 0);
+    border-color: silver;
+}
+
+#motherbox{
+    display: flex;
+    grid-row: 1fr 1fr;
+    width: 90%;
+    height: 90%;
+    margin-left: 5%;
+}
+
+#text{
+    margin-left: 5%;
+    width: 50%;
+    margin-top: 20%;
+}
+
+
+#cjay_image{
+    width: 60%;
+    height: 120%;
+    margin-left: 5%;
+    margin-top: 0%;
+}
+
+#name_header{
+    font-family: Swis721 Hv BT;
+    font-size: 300%;
+    margin-bottom: 0%;
+    margin-top: 0%;
+}
+
+/* ............................................................................ */
+
+/* ............................................................................ */
+
+#about_div{
+    background-image: linear-gradient(to top,  rgba(0, 33, 52, 0.678), white);
+    padding-top: 0%;
+    margin-top: 0%;
+    border: 1px solid;
+}
+
+#about_heading{
+    margin-top: 5%;
+    font-size: 50px;
+    font-family: Arial;
+    color: rgb(14, 34, 134);
+}
+
+/* ................................................................................. */
+
+/* ........................................................................................... */
+
+#contact_heading{
+    font-size: 50px;
+    font-family: Arial;
+    color: rgb(14, 34, 134);
+}
+
+#contact_div{
+    margin-left: 15%;
+    width: 70%;
+    overflow: hidden;
+}
+
+#paragraph_box{
+    width: 80%;
+    margin-left: 10%;
+}
+
+#firstname_input{
+    width: 45%;
+    height: 50px;
+    padding-left: 2%;
+    border: 1.5px solid;
+}
+
+#lastname_input{
+    width: 45%;
+    margin-left: 4.6%;
+    height: 50px;
+    padding-left: 2%;
+    border: 1.5px solid;
+}
+
+#email_input{
+    width: 45%;
+    height: 50px;
+    padding-left: 2%;
+    border: 1.5px solid;
+}
+
+#phone_input{
+    width: 45%;
+    margin-left: 4.6%;
+    height: 50px;
+    padding-left: 2%;
+    border: 1.5px solid;
+}
+
+#subject_input{
+    width: 97%;
+    height: 50px;
+    padding-left: 2%;
+    border: 1.5px solid;
+}
+
+#message_input{
+    border: 1.5px solid;
+    width: 97%;
+    padding-left: 2%;
+    height: 120px;
+}
+
+footer{
+    text-align: center;
+    font-size: larger;
+    color: bisque;
+    background-color: rgb(14, 34, 134);
+    margin-bottom: 0%;
+    text-decoration: none;
+}
+
+footer a { 
+    color: white;
+    text-decoration: none;
+}
